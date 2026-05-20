@@ -283,15 +283,6 @@ export class JobQueue {
               console.log(
                 `[Queue] Resuming stale video job ${job.id} with taskId: ${job.params.taskId}`
               );
-              // We don't change status, just execute (which handles resume)
-              // But we need to ensure executeJob doesn't re-submit.
-              // Actually executeJob calls aiService.generateVideo.
-              // We need to make sure executeJob handles resumption if taskId is present.
-              // Add it to inFlightIds immediately to prevent double processing in next loop
-              // this.executeJob(job); // This is async
-
-              // BUT: executeJob checks inFlightIds.
-              // Let's just reset inFlightIds? No, we need to call executeJob.
               this.executeJob(job);
             } else {
               // No taskId yet, so it failed before submission completed

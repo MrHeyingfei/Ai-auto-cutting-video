@@ -356,8 +356,6 @@ export default defineConfig(({ mode }) => {
     },
     optimizeDeps: {
       include: [
-        'chromadb',
-        '@chroma-core/default-embed',
         '@heroui/react',
         'framer-motion',
         'react-router-dom',

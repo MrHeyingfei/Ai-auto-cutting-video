@@ -157,29 +157,6 @@ const VIDU_AUDIO_PARAMS: ModelParameter[] = [
   },
 ];
 
-const VIDU_REC_PARAMS: ModelParameter[] = [
-  // {
-  //   name: "isRec",
-  //   label: "Recommend Prompt",
-  //   type: "boolean",
-  //   defaultValue: false,
-  //   description: "Use AI recommended prompt",
-  // },
-];
-
-const VIDU_STYLE_PARAMS: ModelParameter[] = [
-  // {
-  //   name: "style",
-  //   label: "Style",
-  //   type: "select",
-  //   options: [
-  //     { label: "General", value: "general" },
-  //     { label: "Anime", value: "anime" },
-  //   ],
-  //   defaultValue: "general",
-  // },
-];
-
 const VOLC_IMAGE_ASPECT_RATIOS = [
   { label: '1:1', value: '1:1' },
   { label: '4:3', value: '4:3' },
@@ -461,7 +438,7 @@ export const DEFAULT_MODELS: ModelConfig[] = [
       ...COMMON_VIDU_PARAMS,
       VIDU_MOVEMENT_PARAM,
       ...VIDU_AUDIO_PARAMS,
-      ...VIDU_REC_PARAMS,
+
       {
         name: 'duration',
         label: 'Duration',
@@ -570,7 +547,7 @@ export const DEFAULT_MODELS: ModelConfig[] = [
       ...COMMON_VIDU_PARAMS,
       VIDU_MOVEMENT_PARAM,
       ...VIDU_AUDIO_PARAMS,
-      ...VIDU_REC_PARAMS,
+
       {
         name: 'duration',
         label: 'Duration',
@@ -626,7 +603,7 @@ export const DEFAULT_MODELS: ModelConfig[] = [
       ...COMMON_VIDU_PARAMS,
       VIDU_MOVEMENT_PARAM,
       ...VIDU_AUDIO_PARAMS,
-      ...VIDU_REC_PARAMS,
+
       {
         name: 'duration',
         label: 'Duration',
@@ -682,7 +659,7 @@ export const DEFAULT_MODELS: ModelConfig[] = [
       ...COMMON_VIDU_PARAMS,
       VIDU_MOVEMENT_PARAM,
       ...VIDU_AUDIO_PARAMS,
-      ...VIDU_REC_PARAMS,
+
       {
         name: 'duration',
         label: 'Duration',
@@ -737,7 +714,7 @@ export const DEFAULT_MODELS: ModelConfig[] = [
       ...COMMON_VIDU_PARAMS,
       VIDU_MOVEMENT_PARAM,
       ...VIDU_AUDIO_PARAMS,
-      ...VIDU_REC_PARAMS,
+
       {
         name: 'duration',
         label: 'Duration',
@@ -786,8 +763,8 @@ export const DEFAULT_MODELS: ModelConfig[] = [
       ...COMMON_VIDU_PARAMS,
       VIDU_MOVEMENT_PARAM,
       ...VIDU_AUDIO_PARAMS,
-      ...VIDU_REC_PARAMS,
-      ...VIDU_STYLE_PARAMS, // Style for text2video
+
+
       {
         name: 'duration',
         label: 'Duration',
