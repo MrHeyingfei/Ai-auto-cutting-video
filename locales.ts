@@ -1,6 +1,6 @@
 export const translations = {
   en: {
-    appTitle: 'Nanshan AI Animata',
+    appTitle: 'Miaoshou AI Animata',
     common: {
       back: 'Back',
       minimize: 'Minimize',
@@ -575,7 +575,7 @@ export const translations = {
     },
   },
   zh: {
-    appTitle: '南山AI短剧版',
+    appTitle: '妙手AI短剧版',
     common: {
       back: '返回',
       minimize: '最小化',

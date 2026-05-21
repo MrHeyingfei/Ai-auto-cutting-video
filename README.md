@@ -218,5 +218,5 @@ A: API 密钥仅存储在浏览器本地存储（LocalStorage）中，不会被�
 ---
 
 <p align="center">
-  Made with ❤️ by Nanshan AI Team
+  Made with ❤️ by Miaoshou AI Team
 </p>

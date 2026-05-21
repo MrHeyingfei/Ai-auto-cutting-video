@@ -8,7 +8,7 @@
  * - 优化建议生成
  *
  * @module services/promptQualityEvaluator
- * @author Nanshan AI Team
+ * @author Miaoshou AI Team
  * @version 1.0.0
  */
 

@@ -1,10 +1,10 @@
 {
-  "name": "nanshanai-animata",
+  "name": "miaoshou-animata",
   "private": true,
   "version": "0.1.0",
   "description": "A local-first AI video shorts creation studio powered by Google Gemini models.",
   "license": "MIT",
-  "author": "Nanshan AI Team",
+  "author": "Miaoshou AI Team",
   "keywords": [
     "ai",
     "video-generation",
